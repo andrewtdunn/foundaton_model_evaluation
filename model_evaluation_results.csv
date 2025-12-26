@@ -1,0 +1,18 @@
+model_id,question,output,latency,token_count,similarity_score,error
+anthropic.claude-3-sonnet-20240229-v1:0,What is a 401 (k) retirement plan?,"A 401(k) plan is a tax-advantaged, defined-contribution retirement savings plan sponsored by employers in the United States. Here are some key details about 401(k) plans:
+
+- Allows employees to save and invest a portion of their paycheck before taxes are taken out. The contributions and investment earnings compound tax-deferred until withdrawn in retirement.
+
+- Employers often match a percentage of the employee's contributions up to a certain limit as an incentive.
+
+- For 2023, an employee can contribute up to $22,500 per year to their 401(k) account. Those over age 50 can contribute an additional $7,500 in ""catch-up"" contributions.
+
+- The funds in the account are invested as directed by the employee, typically among investment options like mutual funds selected by the employer.
+
+- 401(k) plans get their name from the section of the Internal Revenue Code that governs them (section 401(k)).
+
+- They are a popular way for individuals to save for retirement, especially when employers provide matching contributions that essentially act as free money.
+
+So in summary, a 401(k) is an employer-sponsored retirement savings vehicle that allows tax-deferred contributions and investment growth for employees.",5.087619066238403,186.0,0.7,
+anthropic.claude-instant-v1,What is a 401 (k) retirement plan?,,0.10617399215698242,,,An error occurred (ResourceNotFoundException) when calling the InvokeModel operation: This model version has reached the end of its life. Please refer to the AWS documentation for more details.
+anthropic.titan-express-v1,What is a 401 (k) retirement plan?,,0.07769012451171875,,,An error occurred (ValidationException) when calling the InvokeModel operation: The provided model identifier is invalid.
