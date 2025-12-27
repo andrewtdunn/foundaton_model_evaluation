@@ -1,18 +1,31 @@
-model_id,question,output,latency,token_count,similarity_score,error
-anthropic.claude-3-sonnet-20240229-v1:0,What is a 401 (k) retirement plan?,"A 401(k) plan is a tax-advantaged, defined-contribution retirement savings plan sponsored by employers in the United States. Here are some key details about 401(k) plans:
+model_id,question,output,latency,token_count,similarity_score
+anthropic.claude-3-sonnet-20240229-v1:0,What is a 401 (k) retirement plan?,"A 401(k) is a tax-advantaged retirement savings plan sponsored by an employer. Here are some key features of a 401(k) plan:
 
-- Allows employees to save and invest a portion of their paycheck before taxes are taken out. The contributions and investment earnings compound tax-deferred until withdrawn in retirement.
+- It allows employees to contribute a portion of their pre-tax salary to an individual account. The contributions are deducted from the employee's paycheck before income taxes are paid on it.
 
-- Employers often match a percentage of the employee's contributions up to a certain limit as an incentive.
+- Employers may choose to match a percentage of the employee's contributions up to a certain limit. This employer match is a benefit that incentivizes employee participation.
 
-- For 2023, an employee can contribute up to $22,500 per year to their 401(k) account. Those over age 50 can contribute an additional $7,500 in ""catch-up"" contributions.
+- The money contributed to the 401(k), including earnings and gains, grows tax-deferred until withdrawal during retirement. This allows compounding of investment returns without paying taxes until retirement.
 
-- The funds in the account are invested as directed by the employee, typically among investment options like mutual funds selected by the employer.
+- There are annual contribution limits set by the IRS (for 2023 it's $22,500 for those under 50).
 
-- 401(k) plans get their name from the section of the Internal Revenue Code that governs them (section 401(k)).
+- Distributions from 401(k) accounts are taxed as ordinary income during retirement.
 
-- They are a popular way for individuals to save for retirement, especially when employers provide matching contributions that essentially act as free money.
+- Investment options within a 401(k) are selected by the employer and typically include mutual funds covering stocks, bonds and money market assets.
 
-So in summary, a 401(k) is an employer-sponsored retirement savings vehicle that allows tax-deferred contributions and investment growth for employees.",5.087619066238403,186.0,0.7,
-anthropic.claude-instant-v1,What is a 401 (k) retirement plan?,,0.10617399215698242,,,An error occurred (ResourceNotFoundException) when calling the InvokeModel operation: This model version has reached the end of its life. Please refer to the AWS documentation for more details.
-anthropic.titan-express-v1,What is a 401 (k) retirement plan?,,0.07769012451171875,,,An error occurred (ValidationException) when calling the InvokeModel operation: The provided model identifier is invalid.
+The 401(k) is one of the most popular employer-sponsored retirement plans that allows employees to save a portion of their paycheck towards their retirement nest egg in a tax-advantaged way.",5.18334174156189,190,0.8
+anthropic.claude-3-haiku-20240307-v1:0,What is a 401 (k) retirement plan?,"A 401(k) is a type of retirement savings plan that is offered by many employers in the United States. Here are the key features of a 401(k) plan:
+
+1. Employee Contributions: Employees can contribute a portion of their pre-tax salary into the 401(k) plan, up to an annual limit set by the IRS (in 2023, the limit is $22,500 for those aged 50 and over, and $22,500 for those under 50).
+
+2. Employer Contributions: Many employers will match a portion of the employee's contributions, up to a certain percentage of the employee's salary. This employer match is essentially free money for the employee.
+
+3. Tax-Deferred Growth: The money contributed to a 401(k) plan grows on a tax-deferred basis, meaning the employee doesn't pay income taxes on the contributions or investment earnings until they withdraw the money in retirement.
+
+4. Withdrawals: Employees can generally start withdrawing money from their 401(k) without penalty once they reach age 59 1/2. Early withdrawals before this age may be subject to a 10% penalty.
+
+5. Investment Options: 401(k) plans typically offer a range of investment options, such as mutual funds, index funds, and target-date funds, allowing employees to build a diversified portfolio.
+
+The 401(k) plan is a popular retirement savings vehicle because it offers tax advantages, employer contributions, and a structured way for employees to save for their future. It is an important component of many people's overall retirement planning strategy.",3.049337863922119,236,0.8
+amazon.titan-text-express-v1,What is a 401 (k) retirement plan?," company
+A 401(k) is a retirement plan that allows an employee to set aside a portion of their pre-tax income into a tax-deferred account, which can then grow tax-free until retirement. In some cases, employers may also match employee contributions to their 401(k) accounts.",3.3673532009124756,44,0.5

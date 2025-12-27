@@ -2,6 +2,7 @@ import boto3
 import json
 import time
 import pandas as pd
+import test_cases
 from concurrent.futures import ThreadPoolExecutor, as_completed
 
 # iniitiialize Bedrock client
@@ -13,26 +14,33 @@ bedrock_runtime = boto3.client(
 #Model to evaluate
 models = [
   "anthropic.claude-3-sonnet-20240229-v1:0",
-  "anthropic.claude-instant-v1",
-  "anthropic.titan-express-v1"
+  "anthropic.claude-3-haiku-20240307-v1:0",
+  "amazon.titan-text-express-v1"
 ]
 
 # Test cases with ground truth answers
 
-test_cases = [
-  {
-    "question": "What is a 401 (k) retirement plan?",
-    "context": "Financial services",
-    "ground_truth": "A 401(k) is a tax-advantaged retirement savings plan offered by employers."
-  }
-]
+
 
 def invoke_model(model_id, prompt, max_tokens=500):
     """Invoke a model with the given prompt and return the response and metrics."""
     start_time = time.time()
 
+    if ("anthropic.claude-3-haiku-20240307-v1" in model_id):
+        body = json.dumps({
+            "anthropic_version": "bedrock-2023-05-31",
+            "max_tokens": max_tokens,
+            "temperature": 0.5,
+            "messages": [
+              {
+                "role": "user",
+                "content": [{"type": "text", "text": prompt}],
+              }
+            ]                                                                                                                    
+        })
+
     # Prepare request body based on model provider:
-    if ("anthropic" in model_id):
+    elif ("anthropic" in model_id):
         body = json.dumps({
             "anthropic_version": "bedrock-2023-05-31",
             "max_tokens": max_tokens,
@@ -91,7 +99,7 @@ def evaluate_models():
 
   results = []
 
-  for test_case in test_cases:
+  for test_case in test_cases.test_cases:
     prompt = f"Question: {test_case['question']}\nContext: {test_case['context']}"
   
     for model_id in models: 
